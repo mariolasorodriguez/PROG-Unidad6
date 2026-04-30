@@ -1,0 +1,6 @@
+Nombre;Edad;Peso;Estatura
+Carlos García López;28;75.5;1.82
+María Rodríguez Pérez;24;60.0;1.70
+Antonio Martínez;32;88.3;1.79
+Lucía Fernández;21;55.8;1.65
+Pedro Sánchez;30;92.1;1.90
