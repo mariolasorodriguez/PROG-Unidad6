@@ -1,0 +1,4 @@
+Fecha,Temperatura maxima,Temperatura minima
+2020-01-15,12,-1
+2020-01-16,15,2
+2020-01-17,9,-32026-04-30,45,22

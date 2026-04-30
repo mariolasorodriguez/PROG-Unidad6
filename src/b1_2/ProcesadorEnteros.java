@@ -10,9 +10,9 @@ public class ProcesadorEnteros {
         int suma = 0;
         int contador = 0;
 
-        try (Scanner lector = new Scanner(new FileReader("src/b1_2/Enteros.txt"))) {
-            while (lector.hasNextInt()) {
-                int numero = lector.nextInt();
+        try (Scanner reader = new Scanner(new FileReader("src/b1_2/Enteros.txt"))) {
+            while (reader.hasNextInt()) {
+                int numero = reader.nextInt();
                 suma += numero;
                 contador++;
             }

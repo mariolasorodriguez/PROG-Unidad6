@@ -11,10 +11,10 @@ public class LectorNumerosReales {
         double suma = 0;
         int contador = 0;
 
-        try (Scanner lector = new Scanner(new FileReader(rutaFichero))) {
+        try (Scanner reader = new Scanner(new FileReader(rutaFichero))) {
 
-            while (lector.hasNextDouble()) {
-                double numero = lector.nextDouble();
+            while (reader.hasNextDouble()) {
+                double numero = reader.nextDouble();
                 suma += numero;
                 contador++;
             }
